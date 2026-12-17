@@ -1,0 +1,20 @@
+ID = ["EQ001", "EQ002", "EQ003", "EQ002",
+      "EQ004", "EQ001", "EQ005", "EQ003"]
+
+# 1. Convertir en ensemble
+ensemble = set(ID)
+
+# 2. Afficher les identifiants uniques
+print(ensemble)
+
+# 3. Nombre d'identifiants uniques
+print(len(ensemble))
+
+# 4. Comparer le nombre d'éléments
+print("Liste :", len(ID))
+print("Ensemble :", len(ensemble))
+
+# 5. Identifier les identifiants répétés
+for element in ensemble:
+    if ID.count(element) > 1:
+        print(element)

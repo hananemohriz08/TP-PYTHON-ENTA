@@ -1,0 +1,12 @@
+chaine = input("Entrez une chaine : ")
+resultat = ""
+i = 0
+
+while i < len(chaine):
+    compteur = 1
+    while i + compteur < len(chaine) and chaine[i + compteur] == chaine[i]:
+        compteur = compteur + 1
+    resultat = resultat + chaine[i] + str(compteur)
+    i = i + compteur
+
+print("Resultat :", resultat)

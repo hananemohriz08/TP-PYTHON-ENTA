@@ -1,0 +1,10 @@
+ch = input("Donner une chaîne : ")
+c = input("Donner un caractère : ")
+
+compteur = 0
+
+for caractere in ch:
+    if caractere == c:
+        compteur = compteur + 1
+
+print("Nombre d'occurrences :", compteur)

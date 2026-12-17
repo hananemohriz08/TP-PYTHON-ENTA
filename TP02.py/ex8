@@ -1,0 +1,16 @@
+a = int(input("Donner le premier entier : "))
+maxi = a
+
+a = int(input("Donner le deuxième entier : "))
+if a > maxi:
+    maxi = a
+
+a = int(input("Donner le troisième entier : "))
+if a > maxi:
+    maxi = a
+
+a = int(input("Donner le quatrième entier : "))
+if a > maxi:
+    maxi = a
+
+print("Le plus grand est :", maxi)

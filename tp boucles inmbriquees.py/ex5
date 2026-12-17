@@ -1,0 +1,22 @@
+n = int(input("Entrez un nombre entier positif : "))
+texte = str(n)
+nb_chiffres = len(texte)
+somme = 0
+
+for chiffre in texte:
+    somme = somme + int(chiffre) ** nb_chiffres
+
+if somme == n:
+    print(n, "est un nombre d'Armstrong")
+else:
+    print(n, "n'est pas un nombre d'Armstrong")
+N = int(input("Entrez N : "))
+
+for n in range(1, N + 1):
+    texte = str(n)
+    nb_chiffres = len(texte)
+    somme = 0
+    for chiffre in texte:
+        somme = somme + int(chiffre) ** nb_chiffres
+    if somme == n:
+        print(n, "est un nombre d'Armstrong")

@@ -1,0 +1,31 @@
+equip = ["ECG", "IRM", "Scanner", "Échographe",
+         "Moniteur multiparamétrique"]
+
+# 1. Afficher tous les équipements
+print(equip)
+
+# 2. Ajouter un équipement
+equip.append("Défibrillateur")
+print(equip)
+
+# 3. Supprimer Scanner
+equip.remove("Scanner")
+print(equip)
+
+# 4. Vérifier si ECG existe
+print("ECG" in equip)
+
+# 5. Noms contenant plus de 8 caractères
+for e in equip:
+    if len(e) > 8:
+        print(e)
+
+# 6. Nombre total d'équipements
+print("Nombre :", len(equip))
+
+# 7. Copier la liste
+nouvelle_liste = equip.copy()
+
+# 8. Afficher les deux listes
+print("Liste originale :", equip)
+print("Copie :", nouvelle_liste)

@@ -1,0 +1,8 @@
+ch = input("Donner une chaîne : ")
+
+inverse = ""
+
+for i in range(len(ch) - 1, -1, -1):
+    inverse = inverse + ch[i]
+
+print("Chaîne inversée :", inverse)

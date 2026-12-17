@@ -1,0 +1,23 @@
+resultat = ("ECG001", "Patient A", 78, "Normal")
+
+# 1. Décomposer le tuple
+identifiant, patient, frequence, etat = resultat
+
+# 2. Afficher chaque variable
+print(identifiant)
+print(patient)
+print(frequence)
+print(etat)
+
+# 3. Échanger deux variables
+identifiant, patient = patient, identifiant
+print(identifiant, patient)
+
+# 4. Créer un nouveau tuple
+nouveau = (resultat[0], resultat[2], resultat[3])
+print(nouveau)
+
+# 5. Concaténer avec la date
+date = ("17/12/2026",)
+final = nouveau + date
+print(final)

@@ -1,0 +1,6 @@
+x = int(input("Donner un entier : "))
+
+if x < 0:
+    x = -x
+
+print("La valeur absolue est :", x)

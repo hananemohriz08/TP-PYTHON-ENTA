@@ -1,0 +1,30 @@
+frequences = [72, 75, 80, 78, 85, 90, 76, 82]
+
+# 1. Afficher toutes les fréquences
+print(frequences)
+
+# 2. Ajouter une nouvelle mesure
+frequences.append(88)
+print(frequences)
+
+# 3. Trier par ordre croissant
+croissant = sorted(frequences)
+print(croissant)
+
+# 4. Trier par ordre décroissant
+decroissant = sorted(frequences, reverse=True)
+print(decroissant)
+
+# 5. Compter les mesures égales à 80
+print("Nombre de 80 :", frequences.count(80))
+
+# 6. Rechercher la fréquence 90
+print(90 in frequences)
+
+# 7. Créer une liste des fréquences supérieures à 80
+superieures = [f for f in frequences if f > 80]
+print(superieures)
+
+# 8. Calculer la moyenne
+moyenne = sum(frequences) / len(frequences)
+print("Moyenne :", moyenne)

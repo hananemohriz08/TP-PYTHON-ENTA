@@ -1,0 +1,8 @@
+ch = input("Donner une chaîne : ")
+
+resultat = ""
+
+for caractere in ch:
+    resultat = resultat + caractere.upper()
+
+print("En majuscules :", resultat)
